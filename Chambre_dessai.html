@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Document</title>
+</head>
+<body class="h-dvh grid grid-rows-[100px-1fr] gap-y-10">
+    <header class="grid grid-cols-[auto_auto_auto] gap-x-10 ml-7 mr-7 pt-5 pb-5">
+        <div class="text-center">
+            <p><img src="./Assets/life-buoy.svg" class="inline">SnapLink</p>
+        </div >
+        <div class="hidden text-center lg:grid grid-cols-4 gap-x-1 ml-20 mr-20">
+            <a href="./Pages/Platform.html">Platform</a>
+            <a href="./Pages/Domains.html">Domains</a>
+            <a href="./Pages/Pricing.html">Pricing</a>
+            <a href="./Pages/Ressources.html">Ressources</a>
+        </div>
+        <div class="text-center">
+            <p class="hover:bg-yellow-400 bg-black rounded-xl text-white w-fit pl-3 pr-3">Signup</p>
+        </div>
+        <div class=" lg:hidden">
+             <img src="./Assets/menu.svg" class="inline active:stroke-red-500 ">
+        </div>
+    </header>
+    <script>
+        const MenuH = document.querySelector(".MenuH")
+        const MenuMobile = document.querySelector(".Liens")
+
+        MenuH.addEventListener('click',()=>{
+            MenuMobile.classList.toggle('MenuH')
+        })
+    </script>
+</body>

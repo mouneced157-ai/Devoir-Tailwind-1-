@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="">
+    <header class="container mx-auto p-8">
+        <div id="Navbar"
+        class="bg-slate-500 flex justify-between 
+        flex-wrap p-2 px-6 rounded-lg text-white 
+        items-center">
+            <div class="text-2xl">
+                <a href="./index.html">SnapLink</a>
+            </div>
+            <div class="block md:hidden">
+                <label id="NavToggle" for="toggleNavbar"
+                class="flex gap-1 p-2 px-4 border
+                border-current rounded-lg cursor-pointer select-none
+                text-white">
+                    <img src="./Assets/menu.svg">
+                    Menu
+                </label>
+            </div>
+            <input type="checkbox" id="toggleNavbar" class="peer hidden">
+            <ul class="
+            text-xl md:text-lg my-5 md:my-0
+            h-0 w-full overflow-hidden
+            peer-checked:h-fit absolute
+            md:relative
+            peer-checked:relative
+            md:w-auto md:h-fit
+            flex gap-3 items-center
+            md:justify-center
+            md:peer-checked:items-center justify-stretch
+            peer-checked:flex-grow
+            peer-checked:flex-col
+            md:peer-checked:flex-row 
+            md:peer-checked:flex-grow-0
+            opacity-0 md:opacity-100
+            peer-checked:opacity-100 transition duration-300
+            peer-checked:translate-y-2
+            md:peer-checked:translate-y-0
+            ">
+                <li class="px-4 rounded-lg text-center hover:bg-blue-500">
+                    <a href="./Pages/Platform.html">Platform</a><img src="./Assets/chevron-down.svg" class="inline"></li>
+                <li class="px-4 rounded-lg text-center hover:bg-blue-500">
+                    <a href="./Pages/Domains.html">Domains</a></li>
+                <li class="px-4 rounded-lg text-center hover:bg-blue-500">
+                    <a href="./Pages/Pricing.html">Pricing</a></li>
+                <li class="px-4 rounded-lg text-center hover:bg-blue-500">
+                    <a href="./Pages/Ressources.html">Ressources </a></li>
+               
+            </ul>
+        </div>
+    </header>
+</body>
+</html>

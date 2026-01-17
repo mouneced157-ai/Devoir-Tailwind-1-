@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Document</title>
+</head>
+<body class="h-dvh grid grid-rows-[100px-1fr] gap-y-2">
+    <header class="container mx-auto p-8">
+        <div id="Navbar"
+        class=" flex justify-between 
+        flex-wrap p-2 px-6 rounded-lg  
+        items-center">
+            <div class="text-2xl">
+                <a href="./index.html">SnapLink</a>
+            </div>
+            <div class="block md:hidden">
+                <label id="NavToggle" for="toggleNavbar"
+                class="flex gap-1 p-2 px-4 border
+                border-current rounded-lg cursor-pointer select-none
+                text-white">
+                    <img src="./Assets/menu.svg">
+                </label>
+            </div>
+            <input type="checkbox" id="toggleNavbar" class="peer hidden">
+            <ul class="
+            text-xl md:text-lg my-5 md:my-0
+            h-0 w-full overflow-hidden
+            peer-checked:h-fit absolute
+            md:relative
+            peer-checked:relative
+            md:w-auto md:h-fit
+            flex gap-3 items-center
+            md:justify-center
+            md:peer-checked:items-center justify-stretch
+            peer-checked:flex-grow
+            peer-checked:flex-col
+            md:peer-checked:flex-row 
+            md:peer-checked:flex-grow-0
+            opacity-0 md:opacity-100
+            peer-checked:opacity-100 transition duration-300
+            peer-checked:translate-y-2
+            md:peer-checked:translate-y-0
+            ">
+                <li class="px-4 rounded-lg text-center hover:bg-blue-500">
+                    <a href="./Pages/Platform.html">Platform</a><img src="./Assets/chevron-down.svg" class="inline"></li>
+                <li class="px-4 rounded-lg text-center hover:bg-blue-500">
+                    <a href="./Pages/Domains.html">Domains</a></li>
+                <li class="px-4 rounded-lg text-center hover:bg-blue-500">
+                    <a href="./Pages/Pricing.html">Pricing</a></li>
+                <li class="px-4 rounded-lg text-center hover:bg-blue-500">
+                    <a href="./Pages/Ressources.html">Ressources</a><img src="./Assets/chevron-down.svg" class="inline"></li>
+               
+            </ul>
+        </div>
+    </header>
+    <main class=" h-fit grid grid-rows-[auto_auto_auto_auto_auto] gap-y-20 justify-around items-center ">
+        <section class="text-center ml-90 mr-90">
+            <p class="text-5xl font-bold ">SMARTER LINKS<img src="./Assets/bomb.svg"class="inline">GREATER<span class="bg-purple rounded-xl"><img src="./Assets/circle-play.svg" class="inline bg-linear-to-r from-blue-400 to-purple-500 rounded-xl h-10 w-15"></span>IMPACT<img src="./Assets/globe.svg"class="inline"></p>
+            <p class="ml-9 mr-9">Amplify every click with intelligent tracking personalized 
+                short links, and AI-driven insights to supercharge your brand's online presence.</p>
+        </section>
+        <section class="ml-30 mr-30 border rounded-lg shadow-lg h-fit p-10 ml-90 mr-90">
+            <form method="post" action="URL.php" class="shadow-lg  p-2">
+                <p class="text justify"><input type="text" placeholder="Shrink any URL instanly..." name="URL" class="w-75">
+                    <img src="./Assets/file.svg" class="inline ml-10">
+                </p>
+            </form>
+            <form method="post" action="URL.php" class="shadow-lg  p-1">
+                <p><input type="text" placeholder="Destination..." name="Destination" class="w-75"></p>
+            </form>
+            <div class=" p-2 grid grid-cols-3">
+                <p class="font-bold">SnapLink</p>
+                <p class="border rounded-xl -ml-10 pl-2 pr-2 w-fit"><span class="border bg-black rounded-xl text-white pl-2 pr-2">14.6k</span>users</p>
+                <p class="text-right"><img src="" class="inline"><img src="./Assets/circle-right-regular-full 2.svg" class="inline h-5 w-5"></p>
+            </div>
+        </section>
+        <section class="grid grid-cols-3 lg:grid-cols-6 gap-x-2 h-fit ml-80 mr-80 ">
+            <div><img src="./Assets/Slacka.svg" class="h-15 w-15"></div>
+            <div><img src="./Assets/bitbucket-brands-solid-full.svg" class="h-15 w-15"></div>
+            <div><img src="./Assets/Hubspot.png" class="h-15 w-15"></div>
+            <div><img src="./Assets/Cansaas.jpg" class="h-15 w-15"></div>
+            <div><img src="./Assets/stripe-brands-solid-full.svg" class="h-15 w-15"></div>
+            <div><img src="./Assets/icons8-google-100.png"class="h-15 w-15"></div>
+        </section>
+        <section class="text-center ml-80 mr-80">
+            <p class="font-bold text-3xl mb-5">NEXT-GEN TOOLS DESIGNED TO FUEL AMBITIOUS MARKETING TEAMS.</p>
+            <p class="ml-15 mr-15">Amplify every click with intelligent tracking personalized 
+                short links, and AI-driven insights to supercharge your brand's online presence.</p>
+        </section>
+        <section class="grid grid-rows-2 mx-60 lg:grid-cols-[auto_350px] gap-x-5 lg:mx-30">
+            <section class="grid grid-rows-[auto_auto_auto_auto] rounded-5xl shadow-lg p-3">
+                <p class="font-bold">Personalized Domain Names.</p>
+                <p class="text-jutify">Create branded links that strengthen your identity, boost engagement and make 
+                    online interaction more meaningful and uniquely yours.
+                </p>
+                <div class="justify-center items-center">
+                    <div class="text-center border rounded-lg  ml-20 mr-20 shadow-lg bg-white relative z-10 w-fit px-5">
+                        <p>snaplink.com <span class="ml-22"><img src="./Assets/external-link.svg" class="inline"> <span class="text-white bg-black rounded-2xl pl-3 pr-3">Generate</span></span></p>
+                    </div>
+                    <div class="text-center  border rounded-lg ml-25 px-4 mr-25 shadow-lg bg-white -mt-3 relative z-5 w-fit">
+                        <p>snaplink.com <span class="ml-17"><img src="./Assets/external-link.svg" class="inline"> <span class="text-white bg-black rounded-2xl pl-3 pr-3">Generate</span></span></p>
+                    </div>
+                    <div class="text-center border rounded-lg px-3 shadow-lg ml-30 mr-25 bg-white -mt-3 position z-2 w-fit">
+                        <p>snaplink.com <span class="ml-7"><img src="./Assets/external-link.svg" class="inline"> <span class="text-white bg-black rounded-2xl pl-3 pr-3">Generate</span></span></p>
+                    </div>
+                </div>
+                <p class="text-right">LearnMore <img src="./Assets/circle-right-regular-full.svg" class="inline h-5 w-5 bg-black"></p>
+            </section>
+            <section class="grid grid-rows-[auto_auto_auto_auto] rounded-5xl shadow-lg p-3 mx-auto">
+                <p class="font-bold">Custom QR Codes.</p>
+                <p class="text-justify">Create scannable experiences with personalized QR codes
+                    that drive engagement and boost visibility
+                </p>
+                <div class="text-center rounded-5xl shadow-lg w-fit px-10 mx-auto">
+                    <img src="./Assets/qr-code.svg" class="inline border-5">
+                    <p><img src="./Assets/files.svg" class="inline"> <span>Copy your link</span></p>
+                </div>
+                <p class="text-right">LearnMore <img src="./Assets/circle-right-regular-full.svg" class="inline h-5 w-5 bg-black"></p>
+            </section>
+        </section>
+    </main>
+    <footer></footer>
+</body>
+</html>
